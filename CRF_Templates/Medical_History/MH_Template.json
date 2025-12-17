@@ -1,0 +1,56 @@
+{
+  "domain": "Medical History",
+  "domain_code": "MH",
+  "version": "1.0",
+  "fields": [
+    {
+      "field_id": "MH_TERM",
+      "label": "Medical History Term",
+      "type": "text",
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "MH_STARTDT",
+      "label": "Start Date",
+      "type": "date",
+      "format": "DD-MMM-YYYY",
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "MH_ENDDT",
+      "label": "End Date",
+      "type": "date",
+      "format": "DD-MMM-YYYY",
+      "required": false,
+      "core": true
+    },
+    {
+      "field_id": "MH_ONGO",
+      "label": "Ongoing?",
+      "type": "radio",
+      "options": [
+        {"value": "Y", "label": "Yes"},
+        {"value": "N", "label": "No"}
+      ],
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "MH_BODSYS",
+      "label": "Body System",
+      "type": "dropdown",
+      "options": [
+        {"value": "CARDIO", "label": "Cardiovascular"},
+        {"value": "RESP", "label": "Respiratory"},
+        {"value": "GI", "label": "Gastrointestinal"},
+        {"value": "NEURO", "label": "Neurological"},
+        {"value": "MUSC", "label": "Musculoskeletal"},
+        {"value": "OTHER", "label": "Other"}
+      ],
+      "required": false,
+      "core": false
+    }
+  ]
+}

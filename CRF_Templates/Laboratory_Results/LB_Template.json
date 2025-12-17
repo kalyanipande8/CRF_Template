@@ -1,0 +1,62 @@
+{
+  "domain": "Laboratory Results",
+  "domain_code": "LB",
+  "version": "1.0",
+  "fields": [
+    {
+      "field_id": "LB_TEST",
+      "label": "Test Name",
+      "type": "text",
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "LB_ORRES",
+      "label": "Result",
+      "type": "number",
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "LB_ORRESU",
+      "label": "Unit",
+      "type": "text",
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "LB_LOW",
+      "label": "Reference Range Low",
+      "type": "number",
+      "required": false,
+      "core": false
+    },
+    {
+      "field_id": "LB_HIGH",
+      "label": "Reference Range High",
+      "type": "number",
+      "required": false,
+      "core": false
+    },
+    {
+      "field_id": "LB_DTC",
+      "label": "Date/Time of Collection",
+      "type": "datetime",
+      "format": "DD-MMM-YYYY HH:MM",
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "LB_CLSIG",
+      "label": "Clinically Significant?",
+      "type": "radio",
+      "options": [
+        {"value": "Y", "label": "Yes"},
+        {"value": "N", "label": "No"},
+        {"value": "NA", "label": "Not Applicable"}
+      ],
+      "required": true,
+      "core": true
+    }
+  ]
+}

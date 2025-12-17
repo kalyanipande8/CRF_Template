@@ -1,0 +1,88 @@
+{
+  "domain": "Vital Signs",
+  "domain_code": "VS",
+  "version": "1.0",
+  "fields": [
+    {
+      "field_id": "VS_DAT",
+      "label": "Date of Assessment",
+      "type": "date",
+      "format": "DD-MMM-YYYY",
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "VS_SYSBP",
+      "label": "Systolic Blood Pressure",
+      "type": "number",
+      "unit": "mmHg",
+      "range": {"min": 0, "max": 300},
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "VS_DIABP",
+      "label": "Diastolic Blood Pressure",
+      "type": "number",
+      "unit": "mmHg",
+      "range": {"min": 0, "max": 200},
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "VS_HR",
+      "label": "Heart Rate",
+      "type": "number",
+      "unit": "bpm",
+      "range": {"min": 0, "max": 250},
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "VS_RESP",
+      "label": "Respiratory Rate",
+      "type": "number",
+      "unit": "breaths/min",
+      "range": {"min": 0, "max": 100},
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "VS_TEMP",
+      "label": "Temperature",
+      "type": "number",
+      "unit": "C",
+      "range": {"min": 30, "max": 45},
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "VS_WEIGHT",
+      "label": "Weight",
+      "type": "number",
+      "unit": "kg",
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "VS_HEIGHT",
+      "label": "Height",
+      "type": "number",
+      "unit": "cm",
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "VS_POS",
+      "label": "Position",
+      "type": "dropdown",
+      "options": [
+        {"value": "SUPINE", "label": "Supine"},
+        {"value": "SITTING", "label": "Sitting"},
+        {"value": "STANDING", "label": "Standing"}
+      ],
+      "required": true,
+      "core": true
+    }
+  ]
+}

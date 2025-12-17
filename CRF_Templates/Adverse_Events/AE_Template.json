@@ -1,0 +1,90 @@
+{
+  "domain": "Adverse Events",
+  "domain_code": "AE",
+  "version": "1.0",
+  "fields": [
+    {
+      "field_id": "AE_TERM",
+      "label": "Adverse Event Term",
+      "type": "text",
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "AE_STARTDT",
+      "label": "Start Date",
+      "type": "date",
+      "format": "DD-MMM-YYYY",
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "AE_ENDDT",
+      "label": "End Date",
+      "type": "date",
+      "format": "DD-MMM-YYYY",
+      "required": false,
+      "core": true
+    },
+    {
+      "field_id": "AE_ONGO",
+      "label": "Ongoing?",
+      "type": "radio",
+      "options": [
+        {"value": "Y", "label": "Yes"},
+        {"value": "N", "label": "No"}
+      ],
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "AE_SEV",
+      "label": "Severity",
+      "type": "dropdown",
+      "options": [
+        {"value": "MILD", "label": "Mild"},
+        {"value": "MOD", "label": "Moderate"},
+        {"value": "SEV", "label": "Severe"}
+      ],
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "AE_REL",
+      "label": "Relationship to Study Drug",
+      "type": "dropdown",
+      "options": [
+        {"value": "REL", "label": "Related"},
+        {"value": "NOTREL", "label": "Not Related"}
+      ],
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "AE_OUT",
+      "label": "Outcome",
+      "type": "dropdown",
+      "options": [
+        {"value": "REC", "label": "Recovered/Resolved"},
+        {"value": "RECWSEQ", "label": "Recovered/Resolved with Sequelae"},
+        {"value": "RECING", "label": "Recovering/Resolving"},
+        {"value": "NOTREC", "label": "Not Recovered/Not Resolved"},
+        {"value": "FATAL", "label": "Fatal"},
+        {"value": "UNK", "label": "Unknown"}
+      ],
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "AE_SER",
+      "label": "Serious Adverse Event?",
+      "type": "radio",
+      "options": [
+        {"value": "Y", "label": "Yes"},
+        {"value": "N", "label": "No"}
+      ],
+      "required": true,
+      "core": true
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "domain": "Demographics",
+  "domain_code": "DM",
+  "version": "1.0",
+  "fields": [
+    {
+      "field_id": "DM_SUBJID",
+      "label": "Subject ID",
+      "type": "text",
+      "length": 10,
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "DM_BRTHDT",
+      "label": "Date of Birth",
+      "type": "date",
+      "format": "DD-MMM-YYYY",
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "DM_SEX",
+      "label": "Sex",
+      "type": "radio",
+      "options": [
+        {"value": "M", "label": "Male"},
+        {"value": "F", "label": "Female"},
+        {"value": "U", "label": "Unknown"}
+      ],
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "DM_RACE",
+      "label": "Race",
+      "type": "checkbox",
+      "options": [
+        {"value": "WHITE", "label": "White"},
+        {"value": "BLACK", "label": "Black or African American"},
+        {"value": "ASIAN", "label": "Asian"},
+        {"value": "AMERIND", "label": "American Indian or Alaska Native"},
+        {"value": "HAWAIIAN", "label": "Native Hawaiian or Other Pacific Islander"},
+        {"value": "OTHER", "label": "Other"}
+      ],
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "DM_ETHNIC",
+      "label": "Ethnicity",
+      "type": "radio",
+      "options": [
+        {"value": "HISP", "label": "Hispanic or Latino"},
+        {"value": "NOTHISP", "label": "Not Hispanic or Latino"},
+        {"value": "UNKNOWN", "label": "Unknown"}
+      ],
+      "required": true,
+      "core": true
+    }
+  ]
+}

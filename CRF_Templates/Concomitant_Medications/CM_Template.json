@@ -1,0 +1,97 @@
+{
+  "domain": "Concomitant Medications",
+  "domain_code": "CM",
+  "version": "1.0",
+  "fields": [
+    {
+      "field_id": "CM_TRT",
+      "label": "Medication Name",
+      "type": "text",
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "CM_INDC",
+      "label": "Indication",
+      "type": "text",
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "CM_DOSE",
+      "label": "Dose",
+      "type": "number",
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "CM_UNIT",
+      "label": "Unit",
+      "type": "dropdown",
+      "options": [
+        {"value": "mg", "label": "mg"},
+        {"value": "g", "label": "g"},
+        {"value": "ml", "label": "ml"},
+        {"value": "tab", "label": "tablet"},
+        {"value": "cap", "label": "capsule"}
+      ],
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "CM_FREQ",
+      "label": "Frequency",
+      "type": "dropdown",
+      "options": [
+        {"value": "QD", "label": "Once Daily"},
+        {"value": "BID", "label": "Twice Daily"},
+        {"value": "TID", "label": "Three Times Daily"},
+        {"value": "QID", "label": "Four Times Daily"},
+        {"value": "PRN", "label": "As Needed"}
+      ],
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "CM_ROUTE",
+      "label": "Route",
+      "type": "dropdown",
+      "options": [
+        {"value": "PO", "label": "Oral"},
+        {"value": "IV", "label": "Intravenous"},
+        {"value": "IM", "label": "Intramuscular"},
+        {"value": "SC", "label": "Subcutaneous"},
+        {"value": "TOP", "label": "Topical"}
+      ],
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "CM_STARTDT",
+      "label": "Start Date",
+      "type": "date",
+      "format": "DD-MMM-YYYY",
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "CM_ENDDT",
+      "label": "End Date",
+      "type": "date",
+      "format": "DD-MMM-YYYY",
+      "required": false,
+      "core": true
+    },
+    {
+      "field_id": "CM_ONGO",
+      "label": "Ongoing?",
+      "type": "radio",
+      "options": [
+        {"value": "Y", "label": "Yes"},
+        {"value": "N", "label": "No"}
+      ],
+      "required": true,
+      "core": true
+    }
+  ]
+}

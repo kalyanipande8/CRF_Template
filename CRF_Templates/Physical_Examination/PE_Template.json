@@ -1,0 +1,65 @@
+{
+  "domain": "Physical Examination",
+  "domain_code": "PE",
+  "version": "1.0",
+  "fields": [
+    {
+      "field_id": "PE_DAT",
+      "label": "Date of Examination",
+      "type": "date",
+      "format": "DD-MMM-YYYY",
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "PE_BODSYS",
+      "label": "Body System",
+      "type": "dropdown",
+      "options": [
+        {"value": "GEN", "label": "General Appearance"},
+        {"value": "HEENT", "label": "Head, Eyes, Ears, Nose, Throat"},
+        {"value": "RESP", "label": "Respiratory"},
+        {"value": "CV", "label": "Cardiovascular"},
+        {"value": "ABD", "label": "Abdomen"},
+        {"value": "NEURO", "label": "Neurological"},
+        {"value": "SKIN", "label": "Skin"},
+        {"value": "MSK", "label": "Musculoskeletal"},
+        {"value": "LYMPH", "label": "Lymph Nodes"}
+      ],
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "PE_STAT",
+      "label": "Status",
+      "type": "radio",
+      "options": [
+        {"value": "NORM", "label": "Normal"},
+        {"value": "ABNORM", "label": "Abnormal"},
+        {"value": "NE", "label": "Not Examined"}
+      ],
+      "required": true,
+      "core": true
+    },
+    {
+      "field_id": "PE_DESC",
+      "label": "Description of Abnormality",
+      "type": "textarea",
+      "required": false,
+      "core": true,
+      "condition": "PE_STAT == 'ABNORM'"
+    },
+    {
+      "field_id": "PE_CLSIG",
+      "label": "Clinically Significant?",
+      "type": "radio",
+      "options": [
+        {"value": "Y", "label": "Yes"},
+        {"value": "N", "label": "No"}
+      ],
+      "required": false,
+      "core": true,
+      "condition": "PE_STAT == 'ABNORM'"
+    }
+  ]
+}
